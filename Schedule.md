@@ -7,7 +7,8 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 4. _2018-04-22: [WIP post] (Sam Swift)_
 5. _2018-04-29: [Reporting is a Gateway Drug] (Scott Breitenother)_
 6. _2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)_
-7. _2018-05-11: [WIP post] (Sam Swift)_
-8. _2018-05-18: [WIP post] (Scott Breitenother)_
+7. _2018-05-13: [Guest post]_
+8. _2018-05-20: [WIP post] (Sam Swift)_
+9. _2018-05-17: [WIP post] (Scott Breitenother)_
 
 
