@@ -4,13 +4,19 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 1. 2018-04-01: "One Size Fits None" (Michael Kaminsky)
 2. 2018-04-08: "The Attribution Dilemma" (Scott Breitenother)
 3. 2018-04-15: "Data Dies in Darkness" (Michael Kaminsky)
-4. _2018-04-22: [WIP post] (Sam Swift)_
-5. _2018-04-29: [Reporting is a Gateway Drug] (Scott Breitenother)_
+4. 2018-04-22: Skip
+5. 2018-04-29: Reporting is a Gateway Drug (Scott Breitenother)
 6. _2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)_
-7. _2018-05-13: [Guest post] (Ilan Man)_
-8. _2018-05-20: [WIP post] (Sam Swift)_
+7. _2018-05-13: "Practical Tips for Real-World Data Science" (Ilan Man)_
+8. _2018-05-20: Skip?_
 9. _2018-05-27: [WIP post] (Scott Breitenother)_
 10. _2018-06-03: [WIP post] (Michael Kaminsky)_
-11. _2018-06-10: [Guest post] (TBD)_
+11. _2018-06-10: [Guest post] (Harlan Harris)_
+12. _2018-06-17: [Guest post] (Jason Dolatshahi)_
+13. _2018-06-24: [WIP post] (Scott Breitenother)_
+14. _2018-07-01: [WIP post] (Michael Kaminsky)_
+15. _2018-07-08: [Guest post] (Archimedes Stuk)_
+15. _2018-07-16: [Guest post] (Ilan Man)_
+
 
 
