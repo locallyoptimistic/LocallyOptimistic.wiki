@@ -6,7 +6,7 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 3. 2018-04-15: "Data Dies in Darkness" (Michael Kaminsky)
 4. 2018-04-22: Skip
 5. 2018-04-29: Reporting is a Gateway Drug (Scott Breitenother)
-6. _2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)_
+6. 2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)
 7. _2018-05-13: "Practical Tips for Real-World Data Science" (Ilan Man)_
 8. _2018-05-20: [WIP post] (Michael Kaminsky)_
 9. _2018-05-27: [WIP post] (Scott Breitenother)_
