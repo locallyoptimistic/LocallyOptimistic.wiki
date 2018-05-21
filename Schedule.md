@@ -8,7 +8,7 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 * 2018-04-29: Reporting is a Gateway Drug (Scott Breitenother)
 * 2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)
 * 2018-05-13: "Practical Tips for Real-World Data Science" (Ilan Man)
-* _2018-05-20: "Agile Analytics Part 1: The Good Stuff" (Michael Kaminsky_
+* 2018-05-20: "Agile Analytics Part 1: The Good Stuff" (Michael Kaminsky)
 * _2018-05-27: [WIP post] (Scott Breitenother)_
 * _2018-06-03: "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)_
 * _2018-06-10: [Guest post] (Harlan Harris)_
