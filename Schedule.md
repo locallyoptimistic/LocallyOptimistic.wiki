@@ -9,16 +9,17 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 * 2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)
 * 2018-05-13: "Practical Tips for Real-World Data Science" (Ilan Man)
 * 2018-05-20: "Agile Analytics Part 1: The Good Stuff" (Michael Kaminsky)
-* _2018-05-27: [WIP post] (Scott Breitenother)_
-* _2018-06-03: "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)_
-* _2018-06-10: [Guest post] (Harlan Harris)_
-* _2018-06-17: [Guest post] (Jason Dolatshahi)_
-* _2018-06-24: [WIP post] (Scott Breitenother)_
-* _2018-07-01: "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)_
-* _2018-07-08: [Guest post] (Archimedes Stuk)_
-* _2018-07-15: [Guest post] (Ilan Man)_
-* _2018-07-22: [WIP post] (Scott Breitenother)_
-* _2018-07-29: [WIP post] (Michael Kaminsky)_
-* _2018-08-05: [Guest post] (Audrey Messer)_
-* _2018-08-12: [Guest post] (TBD)_
+* 2018-05-28: "Should Your Data Warehouse Have an SLA?" (Part 1) (Scott Breitenother)
+* 2018-06-03: "Model Building in a Dynamic Environment" (Ilan Man)
+
+To be published
+* "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)
+* [Guest post] (Harlan Harris)
+* [Guest post] (Jason Dolatshahi)
+* Should Your Data Warehouse Have an SLA? (Part 2) (Scott Breitenother)
+* "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
+* [Guest post] (Archimedes Stuk)
+* [Guest post] (Ilan Man)
+* [Guest post] (Audrey Messer)
+* [Guest post] (TBD)
 
