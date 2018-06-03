@@ -4,7 +4,6 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 * 2018-04-01: "One Size Fits None" (Michael Kaminsky)
 * 2018-04-08: "The Attribution Dilemma" (Scott Breitenother)
 * 2018-04-15: "Data Dies in Darkness" (Michael Kaminsky)
-* 2018-04-22: Skip
 * 2018-04-29: Reporting is a Gateway Drug (Scott Breitenother)
 * 2018-05-06: "Investing in the Data Platform" (Michael Kaminsky)
 * 2018-05-13: "Practical Tips for Real-World Data Science" (Ilan Man)
