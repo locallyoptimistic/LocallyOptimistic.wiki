@@ -10,10 +10,12 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 * 2018-05-20: "Agile Analytics Part 1: The Good Stuff" (Michael Kaminsky)
 * 2018-05-28: "Should Your Data Warehouse Have an SLA?" (Part 1) (Scott Breitenother)
 * 2018-06-03: "Model Building in a Dynamic Environment" (Ilan Man)
+* 2018-06-10: "The Value of Reordering Lists" (Harlan Harris)
 
-To be published
+To be published - Complete
+
+To be published - WIP
 * "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)
-* [Guest post] (Harlan Harris)
 * [Guest post] (Jason Dolatshahi)
 * "Should Your Data Warehouse Have an SLA?" (Part 2) (Scott Breitenother)
 * "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
