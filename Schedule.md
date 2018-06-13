@@ -15,12 +15,9 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Futur
 To be published - Complete
 
 To be published - WIP
-* "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)
-* [Guest post] (Jason Dolatshahi)
-* "Should Your Data Warehouse Have an SLA?" (Part 2) (Scott Breitenother)
-* "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
-* [Guest post] (Archimedes Stuk)
-* [Guest post] (Ilan Man)
-* [Guest post] (Audrey Messer)
-* [Guest post] (TBD)
-
+* 2018-06-17: "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)
+* 2018-06-24: "Should Your Data Warehouse Have an SLA?" (Part 2) (Scott Breitenother)
+* 2018-07-01: "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
+* 2018-07-08: "Web Analytics Maintenance Process" (Ana Kravitz)
+* 2018-07-15: "Bad communication kills good analytics" (Randy Clinton)
+* 2018-07-22: TBD (Ilan Man)
