@@ -1,5 +1,5 @@
 #  Post schedule
-Goal is to have the next 4+ posts scheduled and the next 2+ posts written. Future posts are in _italics_
+Goal is to have the next 4+ posts scheduled and the next 2+ posts written.
 
 * 2018-04-01: "One Size Fits None" (Michael Kaminsky)
 * 2018-04-08: "The Attribution Dilemma" (Scott Breitenother)
