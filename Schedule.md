@@ -13,12 +13,12 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written.
 * 2018-06-10: "The Value of Reordering Lists" (Harlan Harris)
 * 2018-06-17: "Agile Analytics Part 2: The Bad Stuff" (Michael Kaminsky)
 * 2018-06-24: "Should Your Data Warehouse Have an SLA?" (Part 2) (Scott Breitenother)
+* 2018-07-01: "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
 
 To be published - Complete
 
 To be published - WIP
 
-* 2018-07-01: "Agile Analytics Part 3: The Adjustments" (Michael Kaminsky)
 * 2018-07-08: "Web Analytics Maintenance Process" (Ana Kravitz)
 * 2018-07-15: "Bad communication kills good analytics" (Randy Clinton)
 * 2018-07-22: "Prioritizing Prioritization" (Ilan Man)
