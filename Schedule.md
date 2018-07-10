@@ -21,3 +21,8 @@ To be published - Complete
 
 To be published - WIP
 * 2018-07-22: "Prioritizing Prioritization" (Ilan Man)
+* 2018-07-29: "The Blacker the Box" (Michael Kaminsky)
+* 2018-08-05: TBD (Scott Breitenother)
+* 2018-08-12: "What is 'wrong' data" (Randy Clinton)
+* 2018-08-19: TBD
+* 2018-08-26: TBD (Michelle Ballen)
