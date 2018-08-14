@@ -19,12 +19,12 @@ Goal is to have the next 4+ posts scheduled and the next 2+ posts written.
 * 2018-07-22: "Prioritizing Prioritization" (Ilan Man)
 * 2018-07-29: "The Blacker the Box" (Michael Kaminsky)
 * 2018-08-05: "Building Your Analytics Brain Trust" (Scott Breitenother)
+* 2018-08-12: "Adding Context to Your Analysis with Annotations" (Michelle Ballen)
 
 To be published - Complete
 
 To be published - WIP
 
-* 2018-08-12: "Adding Context to Your Analysis with Annotations" (Michelle Ballen)
 * 2018-08-19: "What is 'wrong' data" (Randy Clinton)
 * 2018-08-26: "A chat about A/B testing" (Ilan Man)
 * 2018-09-02: TBD (Felix Puetsch)
