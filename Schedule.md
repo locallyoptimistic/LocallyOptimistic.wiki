@@ -29,4 +29,4 @@ To be published - WIP
 * 2018-08-26: "A chat about A/B testing" (Ilan Man)
 * 2018-09-02: TBD (Felix Puetsch)
 * 2018-09-09: "On Model Interpretability" (Sanjay Hariharan)
-* 2018-09-16: Code as Configuration (Michael Kaminsky)
+* 2018-09-16: "Code as Configuration" (Michael Kaminsky)
